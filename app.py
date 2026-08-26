@@ -73,6 +73,9 @@ st.markdown(
     <style>
     :root { --ink: #17324d; --muted: #617387; --teal: #176b73; --gold: #e9a23b; }
     .stApp { background: #f3f7f8; }
+    [data-testid="stToolbar"], [data-testid="stDecoration"],
+    [data-testid="stStatusWidget"], .stAppDeployButton,
+    #MainMenu, footer { visibility: hidden; display: none; }
     .block-container { max-width: 980px; padding: 2.8rem 2rem 4rem; }
     .hero { background: linear-gradient(120deg, #123b55 0%, #176b73 100%); color: white;
             padding: 2.3rem 2.6rem; border-radius: 18px; margin-bottom: 1.4rem;
