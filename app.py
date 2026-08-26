@@ -158,5 +158,3 @@ if predict_clicked:
     )
     st.caption("Estimate historical dataset ke prices par based hai.")
 
-st.divider()
-st.caption("Car Price Predictor • Random Forest regression model")
