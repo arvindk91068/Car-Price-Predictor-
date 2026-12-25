@@ -361,7 +361,7 @@ def train_bundle(df: pd.DataFrame) -> ModelBundle:
 
     candidates = {
         "Random Forest": RandomForestRegressor(
-            n_estimators=400, min_samples_leaf=1, n_jobs=-1, random_state=RANDOM_STATE
+            n_estimators=400, min_samples_leaf=1, n_jobs=1, random_state=RANDOM_STATE
         ),
         "Gradient Boosting": GradientBoostingRegressor(
             n_estimators=300, learning_rate=0.05, max_depth=4, random_state=RANDOM_STATE
@@ -387,7 +387,7 @@ def train_bundle(df: pd.DataFrame) -> ModelBundle:
         cv = cross_val_score(
             pipe, X_train, y_train,
             cv=KFold(n_splits=CV_FOLDS, shuffle=True, random_state=RANDOM_STATE),
-            scoring="r2", n_jobs=-1,
+            scoring="r2", n_jobs=1,
         ).mean()
 
         rows.append({
