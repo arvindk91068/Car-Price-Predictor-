@@ -59,7 +59,9 @@ http://localhost:8501
 7. Choose any available unique app subdomain, such as `car-price-predictor-arvindk91068`.
 8. Click **Deploy**.
 
-Streamlit will generate a URL ending in `https://car-price-predictor-910.streamlit.app/`.
+Live app: [https://car-price-predictor-smart.streamlit.app/](https://car-price-predictor-smart.streamlit.app/).
+Use this public `.streamlit.app` URL when sharing the app; the `share.streamlit.io/app/...`
+URL is for managing the app and may show an access error to visitors.
 
 ## Privacy
 
