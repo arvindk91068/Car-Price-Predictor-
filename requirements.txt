@@ -1,3 +1,6 @@
 pandas
 scikit-learn
 streamlit
+plotly
+numpy
+Werkzeug
